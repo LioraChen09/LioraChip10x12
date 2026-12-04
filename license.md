@@ -1,5 +1,5 @@
 Copyright (c) 2026, Liora Chen (https://github.com/LioraChen09),  
-with Reserved Font Name "Liora".
+with Reserved Font Names "小莉" and "Liora".
 
 Copyright (c) 2026, The x8y12pxDenkiChip Project Authors (https://github.com/hicchicc/x8y12pxDenkiChip).  
 &nbsp;
